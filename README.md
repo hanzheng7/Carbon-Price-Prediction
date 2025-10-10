@@ -11,17 +11,17 @@ Through this comparison, the project aims to:
 ---
 
 ## Table of Contents
-- [1. Project Overview](#-project-overview)
-- [2. Methods](#-methods)
+- [1. Project Overview](#1-project-overview)
+- [2. Methods](#2-methods)
   - [2.1 Dataset](#21-dataset)
   - [2.2 Preprocessing](#22-preprocessing)
   - [2.3 Models](#23-models)
-- [3. Results](#-results)
-- [4. Insights](#-insights)
-- [5. Environment & Dependencies](#-environment--dependencies)
-- [6. Project Structure](#-project-structure)
-- [7. Future Work](#-future-work)
-- [8. Author](#-author)
+- [3. Results](#3-results)
+- [4. Insights](#4-insights)
+- [5. Environment & Dependencies](#5-environment--dependencies)
+- [6. Project Structure](#6-project-structure)
+- [7. Future Work](#7-future-work)
+- [8. Author](#8-author)
 
 ---
 
