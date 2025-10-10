@@ -104,13 +104,13 @@ openpyxl
 ---
 
 ## 6. Project Structure
-
+```text
 carbon-price-transformer/
-|
-|-- carbonTrade_1.ipynb        # Main Jupyter Notebook (Transformer + ARIMA)
-|-- carbonTrade.xlsx           # Dataset (not included in repo for licensing)
-|-- requirements.txt           # Optional: dependency list
-|-- README.md                  # Project documentation
+│
+├── carbonTrade_1.ipynb        # Main Jupyter Notebook (Transformer + ARIMA)
+├── carbonTrade.xlsx           # Dataset (not included in repo for licensing)
+├── requirements.txt           # Dependency list
+└── README.md                  # Project documentation
 
 ---
 
