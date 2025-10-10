@@ -108,7 +108,7 @@ openpyxl
 carbon-price-transformer/
 │
 ├── carbonTrade_1.ipynb        # Main Jupyter Notebook (Transformer + ARIMA)
-├── carbonTrade.xlsx           # Dataset (not included in repo for licensing)
+├── carbonTrade.xlsx           # Dataset
 ├── requirements.txt           # Dependency list
 └── README.md                  # Project documentation
 ```
