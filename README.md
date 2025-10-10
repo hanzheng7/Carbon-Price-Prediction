@@ -25,7 +25,7 @@ Through this comparison, the project aims to:
 
 ---
 
-## Project Overview
+## 1. Project Overview
 
 Accurate carbon price forecasting is essential for risk management, policy design, and sustainable market development.  
 While classical statistical models such as ARIMA have been widely used, they struggle to capture the **nonlinear** and **long-term dependencies** inherent in financial and environmental data.  
@@ -35,7 +35,7 @@ This project applies a **Transformer model** to capture complex temporal dynamic
 
 ---
 
-## Methods
+## 2. Methods
 
 ### 2.1 Dataset
 - Historical carbon trading data from multiple Chinese regional markets.  
@@ -67,7 +67,7 @@ It leverages self-attention mechanisms to capture long-range temporal dependenci
 
 ---
 
-## Results
+## 3. Results
 
 | Model | MSE | RMSE | R² | MAE |
 |--------|------|------|------|------|
@@ -80,7 +80,7 @@ It leverages self-attention mechanisms to capture long-range temporal dependenci
 
 ---
 
-## Insights
+## 4. Insights
 
 - **Absolute performance:** Comparing Transformer predictions with actual carbon prices shows strong alignment.  
 - **Relative performance:** Comparing Transformer with ARIMA highlights its clear improvement over a well-established baseline.  
@@ -88,7 +88,7 @@ It leverages self-attention mechanisms to capture long-range temporal dependenci
 
 ---
 
-## Environment & Dependencies
+## 5. Environment & Dependencies
 
 **Python Version:** 3.12  
 
@@ -103,7 +103,7 @@ openpyxl
 
 ---
 
-## Project Structure
+## 6. Project Structure
 
 carbon-price-transformer/
 |
@@ -114,7 +114,7 @@ carbon-price-transformer/
 
 ---
 
-## Future Work
+## 7. Future Work
 
 - Explore hybrid models, such as combining LSTM and Transformer architectures.
 
@@ -124,7 +124,7 @@ carbon-price-transformer/
 
 - Implement automated hyperparameter tuning for better performance and generalization.
 
-## Author
+## 8. Author
 
 **Han Zheng**  
 Master of Information, Human-Centered Data Science  
