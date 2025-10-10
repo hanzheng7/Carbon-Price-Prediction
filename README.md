@@ -106,11 +106,11 @@ openpyxl
 ## Project Structure
 
 carbon-price-transformer/
-│
-├── carbonTrade_1.ipynb        # Main Jupyter Notebook (Transformer + ARIMA)
-├── carbonTrade.xlsx           # Dataset (not included in repo for licensing)
-├── requirements.txt           # Optional: dependency list
-└── README.md                  # Project documentation
+|
+|-- carbonTrade_1.ipynb        # Main Jupyter Notebook (Transformer + ARIMA)
+|-- carbonTrade.xlsx           # Dataset (not included in repo for licensing)
+|-- requirements.txt           # Optional: dependency list
+|-- README.md                  # Project documentation
 
 ---
 
@@ -124,10 +124,11 @@ carbon-price-transformer/
 
 - Implement automated hyperparameter tuning for better performance and generalization.
 
-## 🧑‍💻 9. Author
+## Author
 
 **Han Zheng**  
 Master of Information, Human-Centered Data Science  
 University of Toronto  
+Bachelor of Science in Statistics, The Ohio State University 
 
 📫 [LinkedIn](https://www.linkedin.com/in/hanzheng6277/) | [GitHub](https://github.com/hanzheng7)
