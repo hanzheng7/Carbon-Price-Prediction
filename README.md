@@ -111,7 +111,7 @@ carbon-price-transformer/
 ├── carbonTrade.xlsx           # Dataset (not included in repo for licensing)
 ├── requirements.txt           # Dependency list
 └── README.md                  # Project documentation
-
+```
 ---
 
 ## 7. Future Work
